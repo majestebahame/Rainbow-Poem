@@ -1,13 +1,68 @@
-The Rainbow and the Unicorn.
+Week 01: Introduction to Creative Computing
+https://github.com/JGL/IntroductionToCreativeComputing-2026-2027/wiki/People-on-this-course
 
-Purple
-Pink
-Orange
-Blue
-Green
-Indigo
-Unicorn
-Yellow
-Red
-These are the colours of the rainbow.
-And the unicorn.
+Week 02: Counting and Remembering
+https://docs.google.com/document/d/1MkMrF-vnADlGIG94xTjRPraQnnBm7GTsz8UnqenCluc/edit?usp=sharing
+
+Week 03: Functions and Drawing
+https://editor.p5js.org/Majeste/full/7ORB9CehZ
+https://editor.p5js.org/Majeste/full/AFe6Xvu44
+
+Week 04:
+Billiard Ball
+https://editor.p5js.org/Majeste/full/zI_BQ89Eq
+
+Left or Right
+https://editor.p5js.org/Majeste/full/cA9fn0BOw
+
+Seven Circles
+https://editor.p5js.org/Majeste/full/mFNQDDaKw
+
+Week 05:
+Colour Observation
+https://editor.p5js.org/Majeste/full/WQqzZoi3S
+
+Ripples in the pond.
+https://editor.p5js.org/Majeste/full/GcR5tE88e
+
+Living Line I
+https://editor.p5js.org/Majeste/full/h7HAeP-dl
+
+Week 06:
+Coin Toss
+https://editor.p5js.org/Majeste/full/hs1e_Kpis
+
+Drunk Walk I — Brownian Motion
+https://editor.p5js.org/Majeste/full/z2jbrRvuL
+
+Drunk Walk II — Random Lattice Walk
+https://editor.p5js.org/Majeste/full/5fkADk6wN
+
+Drunk Walk III — Smoothed Noise
+https://editor.p5js.org/Majeste/full/5fkADk6wN
+
+Week 07:
+Butt Generator
+https://editor.p5js.org/Majeste/full/UbdIVYY-0
+
+Circle Using Sine and Cosine
+https://editor.p5js.org/Majeste/full/DorTgsEsf
+
+Week 08:
+Colour of a Pixel
+Searching for the Brightest Point
+
+Week 09:
+Collective movement and behaviour
+https://editor.p5js.org/Majeste/full/fQGPF7SY7
+https://editor.p5js.org/Majeste/full/dTCEKdY2T
+
+Conway's Game of Life
+https://editor.p5js.org/Majeste/full/1zny1e04V
+
+Week 10:
+Generating and manipulating text using code
+
+
+
+
